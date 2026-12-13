@@ -1,0 +1,780 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TATA IPL 2027 — Player Detail &amp; Bidding History Modal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2edff14d0ba6d741===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'team-rcb': '#C8102E',
+        'on-team-rcb': '#FFFFFF',
+        'team-csk': '#F9CD05',
+        'on-team-csk': '#1B1B1B',
+        'team-mi': '#004BA0',
+        'on-team-mi': '#FFFFFF',
+        'team-gt': '#1B2133',
+        'on-team-gt': '#FFFFFF',
+        'team-kkr': '#3A225D',
+        'on-team-kkr': '#FFFFFF',
+        'team-lsg': '#0057E2',
+        'on-team-lsg': '#FFFFFF',
+        'team-srh': '#D84315',
+        'on-team-srh': '#080808',
+        'team-dc': '#004C93',
+        'on-team-dc': '#FFFFFF',
+        'team-rr': '#C2185B',
+        'on-team-rr': '#FFFFFF',
+        'team-pbks': '#B71C1C',
+        'on-team-pbks': '#FFFFFF',
+        'light-primary': '#001643',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#162B5C',
+        'light-on-primary-container': '#DAE2FF',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCA',
+        'light-on-secondary-container': '#532200',
+        'light-tertiary': '#004550',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D6F6FF',
+        'light-on-tertiary-container': '#00363F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FD',
+        'light-on-background': '#1B1B1F',
+        'light-surface': '#FBF8FD',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F8',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E3E2E7',
+        'light-on-surface': '#1B1B1F',
+        'light-surface-variant': '#E1E2ED',
+        'light-on-surface-variant': '#44464F',
+        'light-outline': '#757780',
+        'light-outline-variant': '#C5C6D0',
+        'light-inverse-surface': '#303034',
+        'light-inverse-on-surface': '#F2F0F5',
+        'light-inverse-primary': '#B2C5FF',
+        'dark-primary': '#B2C5FF',
+        'dark-on-primary': '#192E5F',
+        'dark-primary-container': '#162B5C',
+        'dark-on-primary-container': '#DAE2FF',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#AB4C00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#FDB787',
+        'dark-on-tertiary': '#4F2502',
+        'dark-tertiary-container': '#4B2200',
+        'dark-on-tertiary-container': '#FFDCC6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121317',
+        'dark-on-background': '#E3E2E7',
+        'dark-surface': '#121317',
+        'dark-surface-dim': '#121317',
+        'dark-surface-bright': '#38393D',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1B1B1F',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343438',
+        'dark-on-surface': '#E3E2E7',
+        'dark-surface-variant': '#44464F',
+        'dark-on-surface-variant': '#C5C6D0',
+        'dark-outline': '#8F909A',
+        'dark-outline-variant': '#44464F',
+        'dark-inverse-surface': '#E3E2E7',
+        'dark-inverse-on-surface': '#303034',
+        'dark-inverse-primary': '#4A5D90',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body min-h-screen">
+
+  <!-- Centered Modal Overlay Stage -->
+  <div class="min-h-screen w-full bg-dark-surface-container-lowest/90 px-gutter-lg py-gutter-xl flex items-center justify-center">
+
+    <!-- Floating Modal Container -->
+    <div role="dialog" aria-modal="true" aria-labelledby="modal-player-name" class="w-full max-w-[980px] bg-dark-surface-container-low border border-dark-outline-variant rounded-md overflow-hidden flex flex-col">
+      <!-- Dynamic Franchise Accent Bar -->
+      <div id="modal-team-bar" class="h-1.5 w-full bg-team-csk transition-colors duration-state-change ease-state-change"></div>
+
+      <!-- Top Player Switcher & Modal Close Bar -->
+      <div class="bg-dark-surface-container-lowest border-b border-dark-outline-variant px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex flex-wrap items-center gap-gutter-xs" role="tablist" aria-label="Featured auction lots">
+          <span class="font-label text-label-md text-dark-on-surface-variant mr-gutter-xs" data-design-text-token="label-md">INSPECT LOT:</span>
+          <div id="player-switcher" class="flex flex-wrap items-center gap-gutter-xs">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <a href="../auction-summary/AuctionSummary.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Close player detail modal" class="inline-flex items-center justify-center w-9 h-9 bg-dark-surface-container text-dark-on-surface rounded-sm border border-dark-outline-variant hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </a>
+      </div>
+
+      <!-- Player Identity & Hammer Outcome Header -->
+      <header class="p-gutter-lg bg-dark-surface-container border-b border-dark-outline-variant flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-start sm:items-center gap-gutter-md">
+          <!-- Passport-Size Portrait -->
+          <div class="w-28 h-28 rounded-sm border border-dark-outline-variant bg-dark-surface-container-lowest overflow-hidden shrink-0">
+            <img id="modal-player-photo" src="https://lh3.googleusercontent.com/aida/ALJJyrDrJ5ulbhY1nDr8mmH8UY5kqcQB0G0JRJi81k1X5Y2Ym1vH1bm-zYygBmi805jeNNCNIYwtM4zOYEMltYQgpFNBHQ3xGwb_0iZ86oAdGRakCymxQO09T95DQ7s9FZg75u1sYz_eRAazeJd8YgHYqVLRMYNPNasD8VHTcyz7n395bxW3HwENhi_EUAI9PD0MQzIZX6eKdh1WBGstQ0HgEfq5UqpCa48XITMSeCkA6PjdkjiJYuKpdcfubO_GWg" alt="Ben Stokes passport portrait" class="w-full h-full object-cover object-top" data-stitch-original-src="f2794196c099bde6===../../images/player_ben_stokes.jpg">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span id="modal-set-tag" class="font-mono text-mono-sm text-dark-primary bg-dark-primary-container/50 border border-dark-primary/40 px-gutter-sm py-gutter-xs rounded-sm tabular-nums" data-design-text-token="mono-sm">
+                SET 2 · AL1 · LOT #09
+              </span>
+              <span id="modal-origin-badge" class="font-label text-label-md text-dark-secondary bg-dark-secondary-container/40 border border-dark-secondary/40 px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="label-md">
+                OVERSEAS
+              </span>
+              <span id="modal-status-badge" data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-success text-on-success rounded-sm font-label">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">gavel</span>
+                <span id="modal-status-text" data-design-text-token="label-lg" class="font-label text-label-lg">SOLD TO CSK</span>
+              </span>
+            </div>
+
+            <h1 id="modal-player-name" class="font-headline text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              Ben Stokes
+            </h1>
+
+            <p id="modal-player-meta" class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+              England · All-Rounder · Left-Hand Bat / Right-Arm Fast · Age 35
+            </p>
+          </div>
+        </div>
+
+        <!-- Final Hammer Price Callout -->
+        <div class="bg-dark-surface-container-lowest border border-dark-outline-variant rounded-md px-gutter-md py-gutter-md flex flex-col items-start md:items-end gap-gutter-xs shrink-0">
+          <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">FINAL HAMMER PRICE</span>
+          <div class="flex items-baseline gap-gutter-sm">
+            <span id="modal-hammer-price" class="font-mono text-mono-lg text-dark-primary tabular-nums" data-design-text-token="mono-lg">₹16.50 Cr</span>
+            <span id="modal-team-pill" class="px-gutter-sm py-gutter-xs rounded-sm font-headline text-label-lg bg-team-csk text-on-team-csk" data-design-text-token="label-lg">CSK</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span id="modal-base-price" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Base ₹2.00 Cr</span>
+            <span class="text-dark-outline-variant">·</span>
+            <span id="modal-uplift" class="font-mono text-mono-sm text-dark-secondary tabular-nums" data-design-text-token="mono-sm">+725% vs Base</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Modal Two-Column Body -->
+      <main class="p-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+
+        <!-- Left 5 Columns: Career Profile, Scouting & Franchise Interest -->
+        <section aria-label="Player career profile" class="lg:col-span-5 flex flex-col gap-gutter-md">
+
+          <!-- Career T20 / IPL Metrics -->
+          <div class="bg-dark-surface-container-lowest border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Career T20 Profile</h2>
+              <span id="modal-ipl-caps" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">45 IPL Matches</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">T20 MATCHES</span>
+                <span id="stat-matches" class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">164</span>
+              </div>
+              <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+                <span id="stat-primary-label" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">RUNS / WICKETS</span>
+                <span id="stat-primary-value" class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">3,420 / 98</span>
+              </div>
+              <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+                <span id="stat-rate-label" class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">STRIKE RATE / ECON</span>
+                <span id="stat-rate-value" class="font-mono text-mono-md text-dark-primary tabular-nums" data-design-text-token="mono-md">136.4 / 8.12</span>
+              </div>
+              <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">PREVIOUS IPL TEAM</span>
+                <span id="stat-prev-team" class="font-mono text-mono-md text-dark-on-surface" data-design-text-token="mono-md">CSK (2023–25)</span>
+              </div>
+            </div>
+
+            <div class="pt-gutter-xs border-t border-dark-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">SCOUTING SUMMARY</span>
+              <p id="modal-scouting-note" class="font-body text-body-sm text-dark-on-surface text-pretty" data-design-text-token="body-sm">
+                High-impact middle-order finisher and middle-overs seam option with proven IPL playoff composure.
+              </p>
+              <div id="modal-skill-tags" class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Franchise Interest Summary -->
+          <div class="bg-dark-surface-container-lowest border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Contested Franchises</h2>
+              <span id="modal-bidders-count" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">3 Teams</span>
+            </div>
+            <div id="modal-contested-teams" class="flex flex-col gap-gutter-xs">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Right 7 Columns: Complete Round-by-Round Bidding History -->
+        <section aria-label="Bidding history ledger" class="lg:col-span-7 bg-dark-surface-container-lowest border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Bidding History Ledger</h2>
+              <p id="modal-ledger-subtitle" class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+                12 paddles raised · Opening bid ₹2.00 Cr to ₹16.50 Cr hammer
+              </p>
+            </div>
+
+            <div class="flex items-center gap-gutter-xs bg-dark-surface-container p-gutter-xs rounded-sm border border-dark-outline-variant">
+              <button type="button" id="sort-desc-btn" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Latest First</span>
+              </button>
+              <button type="button" id="sort-asc-btn" class="px-gutter-sm py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md">Opening First</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Bidding Timeline Table -->
+          <div class="overflow-x-auto border border-dark-outline-variant rounded-sm">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-dark-surface-container border-b border-dark-outline-variant">
+                  <th class="px-gutter-sm py-gutter-sm font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">BID</th>
+                  <th class="px-gutter-sm py-gutter-sm font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">FRANCHISE</th>
+                  <th class="px-gutter-sm py-gutter-sm font-label text-label-md text-dark-on-surface-variant text-right" data-design-text-token="label-md">AMOUNT</th>
+                  <th class="px-gutter-sm py-gutter-sm font-label text-label-md text-dark-on-surface-variant text-right" data-design-text-token="label-md">STEP</th>
+                  <th class="px-gutter-sm py-gutter-sm font-label text-label-md text-dark-on-surface-variant text-right" data-design-text-token="label-md">CLOCK</th>
+                  <th class="px-gutter-sm py-gutter-sm font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">CALL</th>
+                </tr>
+              </thead>
+              <tbody id="modal-bidding-tbody" class="divide-y divide-dark-outline-variant">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Ledger Outcome Strip -->
+          <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-sm px-gutter-md py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">verified</span>
+              <span id="modal-winning-margin" class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">
+                Winning margin: +₹25L over Lucknow Super Giants (₹16.25 Cr)
+              </span>
+            </div>
+            <span id="modal-duration" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+              Auction duration: 2m 14s
+            </span>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Modal Footer -->
+      <footer class="bg-dark-surface-container-lowest border-t border-dark-outline-variant px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <span id="modal-footer-meta" class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+          Lot #09 · Verified by TATA IPL 2027 Auctioneer Desk (Goa)
+        </span>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <a href="../auction-summary/AuctionSummary.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm bg-dark-surface-container text-dark-on-surface rounded-sm border border-dark-outline-variant font-label hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">View Squad Breakdown</span>
+          </a>
+          <a href="../live-auction-room/LiveAuctionRoom.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm bg-dark-primary text-dark-on-primary rounded-sm border border-dark-primary font-label hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">gavel</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Back to Live Auction</span>
+          </a>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <script data-stitch-original-script="f2794196c099bde6===../../images/player_ben_stokes.jpg|||333db8e97b6108df===../../images/player_matheesha_pathirana.jpg|||573f6f7204cb735d===../../images/player_trent_boult.jpg|||3d4c9c787a4d593b===../../images/player_rachin_ravindra.jpg|||aff8529bdadf369e===../../images/player_wanindu_hasaranga.jpg|||f849e77a366b807f===../../images/player_avesh_khan.jpg">
+    const TEAMS = {
+      CSK: { name: 'Chennai Super Kings', bg: 'bg-team-csk', text: 'text-on-team-csk' },
+      LSG: { name: 'Lucknow Super Giants', bg: 'bg-team-lsg', text: 'text-on-team-lsg' },
+      KKR: { name: 'Kolkata Knight Riders', bg: 'bg-team-kkr', text: 'text-on-team-kkr' },
+      MI:  { name: 'Mumbai Indians', bg: 'bg-team-mi', text: 'text-on-team-mi' },
+      RCB: { name: 'Royal Challengers Bengaluru', bg: 'bg-team-rcb', text: 'text-on-team-rcb' },
+      SRH: { name: 'Sunrisers Hyderabad', bg: 'bg-team-srh', text: 'text-on-team-srh' },
+      DC:  { name: 'Delhi Capitals', bg: 'bg-team-dc', text: 'text-on-team-dc' },
+      RR:  { name: 'Rajasthan Royals', bg: 'bg-team-rr', text: 'text-on-team-rr' },
+      PBKS:{ name: 'Punjab Kings', bg: 'bg-team-pbks', text: 'text-on-team-pbks' },
+      GT:  { name: 'Gujarat Titans', bg: 'bg-team-gt', text: 'text-on-team-gt' }
+    };
+
+    const PLAYERS = [
+      {
+        id: 'stokes',
+        name: 'Ben Stokes',
+        photo: 'https://lh3.googleusercontent.com/aida/ALJJyrDrJ5ulbhY1nDr8mmH8UY5kqcQB0G0JRJi81k1X5Y2Ym1vH1bm-zYygBmi805jeNNCNIYwtM4zOYEMltYQgpFNBHQ3xGwb_0iZ86oAdGRakCymxQO09T95DQ7s9FZg75u1sYz_eRAazeJd8YgHYqVLRMYNPNasD8VHTcyz7n395bxW3HwENhi_EUAI9PD0MQzIZX6eKdh1WBGstQ0HgEfq5UqpCa48XITMSeCkA6PjdkjiJYuKpdcfubO_GWg',
+        setTag: 'SET 2 · AL1 · LOT #09',
+        origin: 'OVERSEAS',
+        meta: 'England · All-Rounder · Left-Hand Bat / Right-Arm Fast · Age 35',
+        winner: 'CSK',
+        hammerPrice: '₹16.50 Cr',
+        basePrice: '₹2.00 Cr',
+        uplift: '+725% vs Base',
+        iplCaps: '45 IPL Matches',
+        matches: '164',
+        primaryLabel: 'RUNS / WICKETS',
+        primaryValue: '3,420 / 98',
+        rateLabel: 'STRIKE RATE / ECON',
+        rateValue: '136.4 / 8.12',
+        prevTeam: 'CSK (2023–25)',
+        scoutingNote: 'High-impact middle-order finisher and middle-overs seam option with proven IPL playoff composure.',
+        tags: ['Middle-Order Power', 'Middle-Overs Seam', 'Big-Match Temperament'],
+        contested: [
+          { team: 'CSK', role: 'Winning Bid', maxBid: '₹16.50 Cr', impact: 'Purse left: ₹0.55 Cr' },
+          { team: 'LSG', role: 'Runner-Up', maxBid: '₹16.25 Cr', impact: 'Withdrew at ₹16.50 Cr' },
+          { team: 'KKR', role: 'Early Bidder', maxBid: '₹11.50 Cr', impact: 'Exited after Set 2 surge' }
+        ],
+        winningMargin: 'Winning margin: +₹25L over Lucknow Super Giants (₹16.25 Cr)',
+        duration: 'Auction duration: 2m 14s',
+        lotFooter: 'Lot #09 · Verified by TATA IPL 2027 Auctioneer Desk (Goa)',
+        bids: [
+          { num: 1, team: 'KKR', amount: '₹2.00 Cr', step: 'Base', clock: '14:02:10', call: 'Opening Paddle' },
+          { num: 2, team: 'LSG', amount: '₹2.50 Cr', step: '+₹50L', clock: '14:02:18', call: 'Counter Bid' },
+          { num: 3, team: 'KKR', amount: '₹4.00 Cr', step: '+₹1.50 Cr', clock: '14:02:29', call: 'Accelerated Jump' },
+          { num: 4, team: 'LSG', amount: '₹6.00 Cr', step: '+₹2.00 Cr', clock: '14:02:41', call: 'Counter Bid' },
+          { num: 5, team: 'KKR', amount: '₹8.50 Cr', step: '+₹2.50 Cr', clock: '14:02:55', call: 'Counter Bid' },
+          { num: 6, team: 'LSG', amount: '₹10.00 Cr', step: '+₹1.50 Cr', clock: '14:03:08', call: '10 Cr Milestone' },
+          { num: 7, team: 'KKR', amount: '₹11.50 Cr', step: '+₹1.50 Cr', clock: '14:03:19', call: 'Final KKR Bid' },
+          { num: 8, team: 'CSK', amount: '₹12.50 Cr', step: '+₹1.00 Cr', clock: '14:03:34', call: 'CSK Enters' },
+          { num: 9, team: 'LSG', amount: '₹14.00 Cr', step: '+₹1.50 Cr', clock: '14:03:49', call: 'Counter Bid' },
+          { num: 10, team: 'CSK', amount: '₹15.50 Cr', step: '+₹1.50 Cr', clock: '14:04:02', call: 'Counter Bid' },
+          { num: 11, team: 'LSG', amount: '₹16.25 Cr', step: '+₹75L', clock: '14:04:13', call: 'Final LSG Push' },
+          { num: 12, team: 'CSK', amount: '₹16.50 Cr', step: '+₹25L', clock: '14:04:24', call: 'Hammer Sold' }
+        ]
+      },
+      {
+        id: 'pathirana',
+        name: 'Matheesha Pathirana',
+        photo: 'https://lh3.googleusercontent.com/aida/ALJJyrCu5A44hwOhSKuYhaiXol7DxS9eFvjE8TfIjaw9b0RBqKgWRYUQykZAK2vQp4sSTwJX5H_KMkoHUb4YCRv8YbPDe0gs_O_NF_8RaCwxskWXyP0CIu4vdwaDwMg-XiphKTgofBiHRKsve2C6wpIcmX20ZcjxzOb1QzEc3mPTqEVDqPdK_6EKSFvtuWFHu3Or0y03MT6gNVFaG2UzejkOgYSXpIeTG1krrOR_HFA5gep2EJ5CwhbkWADoA-1mqrjbRwmcXpn4gw',
+        setTag: 'SET 4 · FA1 · LOT #22',
+        origin: 'OVERSEAS',
+        meta: 'Sri Lanka · Fast Bowler · Right-Arm Sling Fast · Age 24',
+        winner: 'KKR',
+        hammerPrice: '₹15.00 Cr',
+        basePrice: '₹2.00 Cr',
+        uplift: '+650% vs Base',
+        iplCaps: '32 IPL Matches',
+        matches: '86',
+        primaryLabel: 'WICKETS / BEST',
+        primaryValue: '118 / 4-28',
+        rateLabel: 'ECONOMY / SR',
+        rateValue: '7.68 / 14.2',
+        prevTeam: 'CSK (2022–26)',
+        scoutingNote: 'Premier death-overs specialist delivering 148+ km/h yorkers and wide-line slower deliveries.',
+        tags: ['Death Overs', '148+ km/h Yorkers', 'Sling Action'],
+        contested: [
+          { team: 'KKR', role: 'Winning Bid', maxBid: '₹15.00 Cr', impact: 'Purse left: ₹7.80 Cr' },
+          { team: 'CSK', role: 'Runner-Up', maxBid: '₹14.75 Cr', impact: 'Purse cap reached' },
+          { team: 'MI', role: 'Mid Bidder', maxBid: '₹11.00 Cr', impact: 'Shifted to Boult' }
+        ],
+        winningMargin: 'Winning margin: +₹25L over Chennai Super Kings (₹14.75 Cr)',
+        duration: 'Auction duration: 1m 52s',
+        lotFooter: 'Lot #22 · Verified by TATA IPL 2027 Auctioneer Desk (Goa)',
+        bids: [
+          { num: 1, team: 'CSK', amount: '₹2.00 Cr', step: 'Base', clock: '15:18:04', call: 'Opening Paddle' },
+          { num: 2, team: 'MI', amount: '₹5.00 Cr', step: '+₹3.00 Cr', clock: '15:18:19', call: 'Accelerated Jump' },
+          { num: 3, team: 'CSK', amount: '₹8.00 Cr', step: '+₹3.00 Cr', clock: '15:18:35', call: 'Counter Bid' },
+          { num: 4, team: 'MI', amount: '₹11.00 Cr', step: '+₹3.00 Cr', clock: '15:18:52', call: 'Final MI Bid' },
+          { num: 5, team: 'KKR', amount: '₹12.50 Cr', step: '+₹1.50 Cr', clock: '15:19:08', call: 'KKR Enters' },
+          { num: 6, team: 'CSK', amount: '₹14.75 Cr', step: '+₹2.25 Cr', clock: '15:19:34', call: 'Final CSK Push' },
+          { num: 7, team: 'KKR', amount: '₹15.00 Cr', step: '+₹25L', clock: '15:19:56', call: 'Hammer Sold' }
+        ]
+      },
+      {
+        id: 'boult',
+        name: 'Trent Boult',
+        photo: 'https://lh3.googleusercontent.com/aida/ALJJyrC0os0o8V0ipecFSaPgqUpgS9ob_OUflynh9E3P3KVMdvfDDrqZei0JQBZkyLKu1WEiTh6QOfMhdJUIAtebfS7SEORi618QEiAUah5ko0fzI3Zgg1lUHHtznbn4s5HJaHm2A1a3VttUz0JpInU_6Jq6hWqVsi8Ez3kDca_F4iJWqzmb0YkVhKdgz7G90FXnj0irYipzvMlNv8BLwX5EqideJnx-Ca8pzLr41hxE0-6imSnrLcwhdD2iOL93WQQ',
+        setTag: 'SET 4 · FA1 · LOT #24',
+        origin: 'OVERSEAS',
+        meta: 'New Zealand · Fast Bowler · Left-Arm Fast-Medium · Age 37',
+        winner: 'MI',
+        hammerPrice: '₹13.50 Cr',
+        basePrice: '₹2.00 Cr',
+        uplift: '+575% vs Base',
+        iplCaps: '112 IPL Matches',
+        matches: '248',
+        primaryLabel: 'WICKETS / BEST',
+        primaryValue: '289 / 4-18',
+        rateLabel: 'ECONOMY / PP WKTS',
+        rateValue: '8.05 / 64',
+        prevTeam: 'MI / RR',
+        scoutingNote: 'Lethal new-ball swing bowler leading the IPL in first-over powerplay breakthroughs.',
+        tags: ['Powerplay Swing', 'Left-Arm Angle', 'Death Yorker'],
+        contested: [
+          { team: 'MI', role: 'Winning Bid', maxBid: '₹13.50 Cr', impact: 'Purse left: ₹1.20 Cr' },
+          { team: 'RR', role: 'Runner-Up', maxBid: '₹13.25 Cr', impact: 'Withdrew at ₹13.50 Cr' },
+          { team: 'PBKS', role: 'Early Bidder', maxBid: '₹9.00 Cr', impact: 'Exited at ₹9.50 Cr' }
+        ],
+        winningMargin: 'Winning margin: +₹25L over Rajasthan Royals (₹13.25 Cr)',
+        duration: 'Auction duration: 1m 41s',
+        lotFooter: 'Lot #24 · Verified by TATA IPL 2027 Auctioneer Desk (Goa)',
+        bids: [
+          { num: 1, team: 'MI', amount: '₹2.00 Cr', step: 'Base', clock: '15:26:12', call: 'Opening Paddle' },
+          { num: 2, team: 'PBKS', amount: '₹6.00 Cr', step: '+₹4.00 Cr', clock: '15:26:29', call: 'Accelerated Jump' },
+          { num: 3, team: 'PBKS', amount: '₹9.00 Cr', step: '+₹3.00 Cr', clock: '15:26:48', call: 'Final PBKS Bid' },
+          { num: 4, team: 'RR', amount: '₹11.50 Cr', step: '+₹2.50 Cr', clock: '15:27:09', call: 'RR Enters' },
+          { num: 5, team: 'MI', amount: '₹12.75 Cr', step: '+₹1.25 Cr', clock: '15:27:25', call: 'Counter Bid' },
+          { num: 6, team: 'RR', amount: '₹13.25 Cr', step: '+₹50L', clock: '15:27:39', call: 'Final RR Push' },
+          { num: 7, team: 'MI', amount: '₹13.50 Cr', step: '+₹25L', clock: '15:27:53', call: 'Hammer Sold' }
+        ]
+      },
+      {
+        id: 'ravindra',
+        name: 'Rachin Ravindra',
+        photo: 'https://lh3.googleusercontent.com/aida/ALJJyrAZ_h8GCw52PD_fdV1wng8CTMdpg7y6EfVFX3fu8CEmqoejLlCQxTNqywNImOpYc7mdsZ5Y3AK_rQIs3KkD4a0TjGJoV5TGFn1MEh9W4bD7y58NXthsaWUuvZYxQ6B5tHyF-PRTO4wpjPMU2raBEfQyXM7t-OgHOt5ZZqGvJMh7FQBAUJckuBPpyVcOadP_oITVkqYFsYcukzcBaqCB8vMwCaBt_mv6N5QvtKTTKZSu7kGdWzt9XvYD-DC5RDmtIeY8',
+        setTag: 'SET 2 · AL1 · LOT #11',
+        origin: 'OVERSEAS',
+        meta: 'New Zealand · All-Rounder · Left-Hand Bat / Left-Arm Orthodox · Age 27',
+        winner: 'KKR',
+        hammerPrice: '₹12.00 Cr',
+        basePrice: '₹1.50 Cr',
+        uplift: '+700% vs Base',
+        iplCaps: '28 IPL Matches',
+        matches: '94',
+        primaryLabel: 'RUNS / WICKETS',
+        primaryValue: '2,310 / 42',
+        rateLabel: 'STRIKE RATE / ECON',
+        rateValue: '143.8 / 7.45',
+        prevTeam: 'CSK (2024–26)',
+        scoutingNote: 'Versatile top-order left-hander who accelerates against spin and gives 2–3 economical overs.',
+        tags: ['Top-Order Leftie', 'Spin Hitter', 'Left-Arm Spin'],
+        contested: [
+          { team: 'KKR', role: 'Winning Bid', maxBid: '₹12.00 Cr', impact: 'Purse left: ₹7.80 Cr' },
+          { team: 'RCB', role: 'Runner-Up', maxBid: '₹11.75 Cr', impact: 'Withdrew at ₹12.00 Cr' },
+          { team: 'DC', role: 'Early Bidder', maxBid: '₹8.00 Cr', impact: 'Exited at ₹8.50 Cr' }
+        ],
+        winningMargin: 'Winning margin: +₹25L over Royal Challengers Bengaluru (₹11.75 Cr)',
+        duration: 'Auction duration: 1m 36s',
+        lotFooter: 'Lot #11 · Verified by TATA IPL 2027 Auctioneer Desk (Goa)',
+        bids: [
+          { num: 1, team: 'DC', amount: '₹1.50 Cr', step: 'Base', clock: '14:16:08', call: 'Opening Paddle' },
+          { num: 2, team: 'RCB', amount: '₹5.00 Cr', step: '+₹3.50 Cr', clock: '14:16:26', call: 'Counter Bid' },
+          { num: 3, team: 'DC', amount: '₹8.00 Cr', step: '+₹3.00 Cr', clock: '14:16:49', call: 'Final DC Bid' },
+          { num: 4, team: 'KKR', amount: '₹10.00 Cr', step: '+₹2.00 Cr', clock: '14:17:08', call: 'KKR Enters' },
+          { num: 5, team: 'RCB', amount: '₹11.75 Cr', step: '+₹1.75 Cr', clock: '14:17:27', call: 'Final RCB Push' },
+          { num: 6, team: 'KKR', amount: '₹12.00 Cr', step: '+₹25L', clock: '14:17:44', call: 'Hammer Sold' }
+        ]
+      },
+      {
+        id: 'hasaranga',
+        name: 'Wanindu Hasaranga',
+        photo: 'https://lh3.googleusercontent.com/aida/ALJJyrCOUtO6WBC8xZfsFH0GUAA-wjdJ0WMshu9W-_TZM-XU2UbC7el-DpwbjfS-J5PykSHB0bXVqHbl_KYDodihobIN_8OB_2iJh4kfpbGqG564zuD2s6N1LP_bk9ECYvbzwYn9LKsfpgnIcnxq3ZQZoW3WrkqyKPdcsjgh5gBmeXzDmwXCmrn9DEFZXCPWemkhG26U_DWK5_zwzwl0EjE1DT1UEjfr9v20bBJ5mOdPKknrp__Q8z031CXT6tDVHBxm8wYIWv8',
+        setTag: 'SET 2 · AL1 · LOT #14',
+        origin: 'OVERSEAS',
+        meta: 'Sri Lanka · All-Rounder · Right-Hand Bat / Leg-Break Googly · Age 29',
+        winner: 'LSG',
+        hammerPrice: '₹11.25 Cr',
+        basePrice: '₹2.00 Cr',
+        uplift: '+463% vs Base',
+        iplCaps: '38 IPL Matches',
+        matches: '198',
+        primaryLabel: 'WICKETS / RUNS',
+        primaryValue: '264 / 1,240',
+        rateLabel: 'ECONOMY / SR',
+        rateValue: '7.52 / 138.6',
+        prevTeam: 'SRH / RR',
+        scoutingNote: 'Attacking middle-overs wrist-spinner with deceptive googly and lower-order pinch-hitting.',
+        tags: ['Wrist-Spin Wickets', 'Googly Specialist', 'Pinch Hitter'],
+        contested: [
+          { team: 'LSG', role: 'Winning Bid', maxBid: '₹11.25 Cr', impact: 'Purse left: ₹15.65 Cr' },
+          { team: 'SRH', role: 'Runner-Up', maxBid: '₹11.00 Cr', impact: 'Withdrew at ₹11.25 Cr' },
+          { team: 'GT', role: 'Early Bidder', maxBid: '₹7.50 Cr', impact: 'Exited at ₹8.00 Cr' }
+        ],
+        winningMargin: 'Winning margin: +₹25L over Sunrisers Hyderabad (₹11.00 Cr)',
+        duration: 'Auction duration: 1m 28s',
+        lotFooter: 'Lot #14 · Verified by TATA IPL 2027 Auctioneer Desk (Goa)',
+        bids: [
+          { num: 1, team: 'GT', amount: '₹2.00 Cr', step: 'Base', clock: '14:31:05', call: 'Opening Paddle' },
+          { num: 2, team: 'SRH', amount: '₹5.50 Cr', step: '+₹3.50 Cr', clock: '14:31:22', call: 'Counter Bid' },
+          { num: 3, team: 'GT', amount: '₹7.50 Cr', step: '+₹2.00 Cr', clock: '14:31:39', call: 'Final GT Bid' },
+          { num: 4, team: 'LSG', amount: '₹9.50 Cr', step: '+₹2.00 Cr', clock: '14:31:57', call: 'LSG Enters' },
+          { num: 5, team: 'SRH', amount: '₹11.00 Cr', step: '+₹1.50 Cr', clock: '14:32:16', call: 'Final SRH Push' },
+          { num: 6, team: 'LSG', amount: '₹11.25 Cr', step: '+₹25L', clock: '14:32:33', call: 'Hammer Sold' }
+        ]
+      },
+      {
+        id: 'avesh',
+        name: 'Avesh Khan',
+        photo: 'https://lh3.googleusercontent.com/aida/ALJJyrC4VJZTTOa5JrJAS58yCb9T2MUodwz0WDqD6HlchCaQYZlbWAK3OKarJPb0l5XlAnxkWv2-TfW56KFID9yk05gPpQR66PxQHKTVmBMU6u4DjUVvDVMPWzinBGfY47qHAI73QIaevYXzL4lZHYnasr1zXpbLy466xlFZFVc2lDy4x10CmPOjXJC3hopKMY5wgQj79PouHn0KTZmzkF6-m_dM5kSK0P3DKLCNc_XIFDXNhYAy_qYgZTw8JOqL',
+        setTag: 'SET 4 · FA1 · LOT #26',
+        origin: 'INDIAN',
+        meta: 'India · Fast Bowler · Right-Arm Fast · Age 30',
+        winner: 'LSG',
+        hammerPrice: '₹9.75 Cr',
+        basePrice: '₹1.50 Cr',
+        uplift: '+550% vs Base',
+        iplCaps: '74 IPL Matches',
+        matches: '112',
+        primaryLabel: 'WICKETS / BEST',
+        primaryValue: '134 / 4-24',
+        rateLabel: 'ECONOMY / DOT %',
+        rateValue: '8.74 / 38.2%',
+        prevTeam: 'LSG (2025–26)',
+        scoutingNote: 'Proven Indian pace spearhead comfortable hitting hard lengths in powerplay and at the death.',
+        tags: ['Indian Pace Core', 'Hard Lengths', 'Death Overs'],
+        contested: [
+          { team: 'LSG', role: 'Winning Bid', maxBid: '₹9.75 Cr', impact: 'Purse left: ₹15.65 Cr' },
+          { team: 'PBKS', role: 'Runner-Up', maxBid: '₹9.50 Cr', impact: 'Withdrew at ₹9.75 Cr' },
+          { team: 'DC', role: 'Early Bidder', maxBid: '₹7.00 Cr', impact: 'Exited at ₹7.50 Cr' }
+        ],
+        winningMargin: 'Winning margin: +₹25L over Punjab Kings (₹9.50 Cr)',
+        duration: 'Auction duration: 1m 19s',
+        lotFooter: 'Lot #26 · Verified by TATA IPL 2027 Auctioneer Desk (Goa)',
+        bids: [
+          { num: 1, team: 'DC', amount: '₹1.50 Cr', step: 'Base', clock: '15:39:11', call: 'Opening Paddle' },
+          { num: 2, team: 'PBKS', amount: '₹4.50 Cr', step: '+₹3.00 Cr', clock: '15:39:25', call: 'Counter Bid' },
+          { num: 3, team: 'DC', amount: '₹7.00 Cr', step: '+₹2.50 Cr', clock: '15:39:42', call: 'Final DC Bid' },
+          { num: 4, team: 'LSG', amount: '₹8.50 Cr', step: '+₹1.50 Cr', clock: '15:39:58', call: 'LSG Enters' },
+          { num: 5, team: 'PBKS', amount: '₹9.50 Cr', step: '+₹1.00 Cr', clock: '15:40:15', call: 'Final PBKS Push' },
+          { num: 6, team: 'LSG', amount: '₹9.75 Cr', step: '+₹25L', clock: '15:40:30', call: 'Hammer Sold' }
+        ]
+      }
+    ];
+
+    let activePlayerId = 'stokes';
+    let sortOrder = 'desc';
+
+    function renderSwitcher() {
+      const container = document.getElementById('player-switcher');
+      container.innerHTML = PLAYERS.map(p => {
+        const isActive = p.id === activePlayerId;
+        const btnClass = isActive
+          ? 'bg-dark-primary text-dark-on-primary border-dark-primary'
+          : 'bg-dark-surface-container text-dark-on-surface-variant border-dark-outline-variant hover:text-dark-on-surface';
+        return `
+          <button
+            type="button"
+            role="tab"
+            aria-selected="${isActive}"
+            onclick="selectPlayer('${p.id}')"
+            class="px-gutter-sm py-gutter-xs rounded-sm border font-label text-label-md transition-colors duration-state-change ease-state-change ${btnClass}"
+          >
+            ${p.name}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderPlayer() {
+      const p = PLAYERS.find(x => x.id === activePlayerId) || PLAYERS[0];
+      const team = TEAMS[p.winner];
+
+      const bar = document.getElementById('modal-team-bar');
+      bar.className = `h-1.5 w-full ${team.bg} transition-colors duration-state-change ease-state-change`;
+
+      const photo = document.getElementById('modal-player-photo');
+      photo.src = p.photo;
+      photo.alt = `${p.name} passport portrait`;
+
+      document.getElementById('modal-set-tag').textContent = p.setTag;
+      document.getElementById('modal-origin-badge').textContent = p.origin;
+      document.getElementById('modal-status-text').textContent = `SOLD TO ${p.winner}`;
+      document.getElementById('modal-player-name').textContent = p.name;
+      document.getElementById('modal-player-meta').textContent = p.meta;
+      document.getElementById('modal-hammer-price').textContent = p.hammerPrice;
+
+      const teamPill = document.getElementById('modal-team-pill');
+      teamPill.className = `px-gutter-sm py-gutter-xs rounded-sm font-headline text-label-lg ${team.bg} ${team.text}`;
+      teamPill.textContent = p.winner;
+
+      document.getElementById('modal-base-price').textContent = `Base ${p.basePrice}`;
+      document.getElementById('modal-uplift').textContent = p.uplift;
+      document.getElementById('modal-ipl-caps').textContent = p.iplCaps;
+      document.getElementById('stat-matches').textContent = p.matches;
+      document.getElementById('stat-primary-label').textContent = p.primaryLabel;
+      document.getElementById('stat-primary-value').textContent = p.primaryValue;
+      document.getElementById('stat-rate-label').textContent = p.rateLabel;
+      document.getElementById('stat-rate-value').textContent = p.rateValue;
+      document.getElementById('stat-prev-team').textContent = p.prevTeam;
+      document.getElementById('modal-scouting-note').textContent = p.scoutingNote;
+
+      document.getElementById('modal-skill-tags').innerHTML = p.tags.map(t => `
+        <span class="px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline-variant rounded-sm font-label text-label-md text-dark-on-surface-variant">${t}</span>
+      `).join('');
+
+      document.getElementById('modal-bidders-count').textContent = `${p.contested.length} Teams`;
+      document.getElementById('modal-contested-teams').innerHTML = p.contested.map(c => {
+        const ct = TEAMS[c.team];
+        return `
+          <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-sm px-gutter-sm py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm font-headline text-label-md ${ct.bg} ${ct.text}">${c.team}</span>
+              <div class="flex flex-col">
+                <span class="font-title text-body-sm text-dark-on-surface">${ct.name}</span>
+                <span class="font-body text-label-md text-dark-on-surface-variant">${c.role} · ${c.impact}</span>
+              </div>
+            </div>
+            <span class="font-mono text-mono-md text-dark-primary tabular-nums whitespace-nowrap shrink-0">${c.maxBid}</span>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('modal-ledger-subtitle').textContent =
+        `${p.bids.length} paddles raised · Opening bid ${p.basePrice} to ${p.hammerPrice} hammer`;
+      document.getElementById('modal-winning-margin').textContent = p.winningMargin;
+      document.getElementById('modal-duration').textContent = p.duration;
+      document.getElementById('modal-footer-meta').textContent = p.lotFooter;
+
+      renderBids(p);
+    }
+
+    function renderBids(p) {
+      const ordered = sortOrder === 'desc' ? [...p.bids].reverse() : [...p.bids];
+      const maxNum = p.bids.length;
+      const tbody = document.getElementById('modal-bidding-tbody');
+
+      tbody.innerHTML = ordered.map(b => {
+        const bt = TEAMS[b.team];
+        const isWinning = b.num === maxNum;
+        const rowBg = isWinning ? 'bg-dark-primary-container/30' : 'bg-dark-surface-container-lowest';
+        const callBadge = isWinning
+          ? `<span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-success text-on-success rounded-sm font-label text-label-md whitespace-nowrap">${b.call}</span>`
+          : `<span class="font-body text-body-sm text-dark-on-surface-variant whitespace-nowrap">${b.call}</span>`;
+
+        return `
+          <tr class="${rowBg}">
+            <td class="px-gutter-sm py-gutter-sm font-mono text-mono-sm text-dark-on-surface-variant tabular-nums whitespace-nowrap">#${String(b.num).padStart(2, '0')}</td>
+            <td class="px-gutter-sm py-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="px-gutter-sm py-gutter-xs rounded-sm font-headline text-label-md ${bt.bg} ${bt.text}">${b.team}</span>
+                <span class="font-body text-body-sm text-dark-on-surface hidden sm:inline">${bt.name}</span>
+              </div>
+            </td>
+            <td class="px-gutter-sm py-gutter-sm font-mono text-mono-md text-dark-primary text-right tabular-nums whitespace-nowrap">${b.amount}</td>
+            <td class="px-gutter-sm py-gutter-sm font-mono text-mono-sm text-dark-secondary text-right tabular-nums whitespace-nowrap">${b.step}</td>
+            <td class="px-gutter-sm py-gutter-sm font-mono text-mono-sm text-dark-on-surface-variant text-right tabular-nums whitespace-nowrap">${b.clock}</td>
+            <td class="px-gutter-sm py-gutter-sm">${callBadge}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function selectPlayer(id) {
+      activePlayerId = id;
+      renderSwitcher();
+      renderPlayer();
+    }
+
+    function setSortOrder(order) {
+      sortOrder = order;
+      const descBtn = document.getElementById('sort-desc-btn');
+      const ascBtn = document.getElementById('sort-asc-btn');
+      if (order === 'desc') {
+        descBtn.className = 'px-gutter-sm py-gutter-xs rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change';
+        ascBtn.className = 'px-gutter-sm py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change';
+      } else {
+        ascBtn.className = 'px-gutter-sm py-gutter-xs rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change';
+        descBtn.className = 'px-gutter-sm py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change';
+      }
+      const p = PLAYERS.find(x => x.id === activePlayerId) || PLAYERS[0];
+      renderBids(p);
+    }
+
+    document.getElementById('sort-desc-btn').addEventListener('click', () => setSortOrder('desc'));
+    document.getElementById('sort-asc-btn').addEventListener('click', () => setSortOrder('asc'));
+
+    renderSwitcher();
+    renderPlayer();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,454 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TATA IPL 2027 — Choose Your Team (Pre-Auction Lobby)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2edff14d0ba6d741===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'team-rcb': '#C8102E',
+        'on-team-rcb': '#FFFFFF',
+        'team-csk': '#F9CD05',
+        'on-team-csk': '#1B1B1B',
+        'team-mi': '#004BA0',
+        'on-team-mi': '#FFFFFF',
+        'team-gt': '#1B2133',
+        'on-team-gt': '#FFFFFF',
+        'team-kkr': '#3A225D',
+        'on-team-kkr': '#FFFFFF',
+        'team-lsg': '#0057E2',
+        'on-team-lsg': '#FFFFFF',
+        'team-srh': '#D84315',
+        'on-team-srh': '#080808',
+        'team-dc': '#004C93',
+        'on-team-dc': '#FFFFFF',
+        'team-rr': '#C2185B',
+        'on-team-rr': '#FFFFFF',
+        'team-pbks': '#B71C1C',
+        'on-team-pbks': '#FFFFFF',
+        'light-primary': '#001643',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#162B5C',
+        'light-on-primary-container': '#DAE2FF',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCA',
+        'light-on-secondary-container': '#532200',
+        'light-tertiary': '#004550',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D6F6FF',
+        'light-on-tertiary-container': '#00363F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FD',
+        'light-on-background': '#1B1B1F',
+        'light-surface': '#FBF8FD',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F8',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7EC',
+        'light-surface-container-highest': '#E3E2E7',
+        'light-on-surface': '#1B1B1F',
+        'light-surface-variant': '#E1E2ED',
+        'light-on-surface-variant': '#44464F',
+        'light-outline': '#757780',
+        'light-outline-variant': '#C5C6D0',
+        'light-inverse-surface': '#303034',
+        'light-inverse-on-surface': '#F2F0F5',
+        'light-inverse-primary': '#B2C5FF',
+        'dark-primary': '#B2C5FF',
+        'dark-on-primary': '#192E5F',
+        'dark-primary-container': '#162B5C',
+        'dark-on-primary-container': '#DAE2FF',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#AB4C00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#FDB787',
+        'dark-on-tertiary': '#4F2502',
+        'dark-tertiary-container': '#4B2200',
+        'dark-on-tertiary-container': '#FFDCC6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121317',
+        'dark-on-background': '#E3E2E7',
+        'dark-surface': '#121317',
+        'dark-surface-dim': '#121317',
+        'dark-surface-bright': '#38393D',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1B1B1F',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343438',
+        'dark-on-surface': '#E3E2E7',
+        'dark-surface-variant': '#44464F',
+        'dark-on-surface-variant': '#C5C6D0',
+        'dark-outline': '#8F909A',
+        'dark-outline-variant': '#44464F',
+        'dark-inverse-surface': '#E3E2E7',
+        'dark-inverse-on-surface': '#303034',
+        'dark-inverse-primary': '#4A5D90',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body min-h-screen">
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Accent Bar -->
+    <div id="lobby-team-bar" class="h-1.5 w-full bg-team-csk transition-colors duration-state-change ease-state-change"></div>
+
+    <!-- Main Centered Pre-Auction Lobby -->
+    <main class="max-w-[1360px] w-full mx-auto px-gutter-lg py-gutter-xl flex-1 flex flex-col gap-gutter-lg">
+
+      <!-- Lobby Header -->
+      <header class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md pb-gutter-md border-b border-dark-outline-variant">
+        <div class="flex items-start gap-gutter-md">
+          <div class="w-12 h-12 rounded-sm bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">gavel</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-dark-primary/10 text-dark-primary border border-dark-primary rounded-sm font-label">
+                <span class="w-2 h-2 rounded-full bg-dark-primary"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">LIVE WAR ROOM · GRAND HYATT, GOA</span>
+              </span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">282 PLAYERS · 39 SETS · ₹130 Cr CAP · RTM ACTIVE</span>
+            </div>
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+              Choose Your IPL Franchise
+            </h1>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              Step into the official TATA IPL 2027 auction table. Inspect each franchise’s remaining purse, overseas slots, RTM cards, and retained core before Mallika Sagar drops the opening gavel.
+            </p>
+          </div>
+        </div>
+
+        <!-- Auction Setup Controls: Mode + Mallika Sagar Voice -->
+        <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+          <div class="flex items-center bg-dark-surface-container p-gutter-xs rounded-sm border border-dark-outline-variant gap-gutter-xs" role="group" aria-label="Select opponent mode">
+            <button id="lobby-mode-ai" type="button" aria-pressed="true" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">AI Bots (9 Bots)</span>
+            </button>
+            <button id="lobby-mode-multiplayer" type="button" aria-pressed="false" class="px-gutter-md py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Multiplayer</span>
+            </button>
+          </div>
+
+          <button id="lobby-voice-toggle" type="button" aria-pressed="true" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-dark-surface-container text-dark-primary rounded-sm border border-dark-primary font-label text-label-lg hover:bg-dark-primary/10 transition-colors duration-state-change ease-state-change">
+            <span id="lobby-voice-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">volume_up</span>
+            <span id="lobby-voice-label" data-design-text-token="label-lg">Mallika Sagar Voice: ON</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- 10-Franchise Interactive Selection Grid -->
+      <section aria-label="All 10 IPL Franchises">
+        <div id="franchise-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- Selected Team Confirmation & Enter Auction Bar -->
+      <footer class="bg-dark-surface-container-lowest border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <span id="confirm-team-badge" class="px-gutter-md py-gutter-sm rounded-sm font-headline text-title-lg bg-team-csk text-on-team-csk" data-design-text-token="title-lg">CSK</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">SELECTED FRANCHISE</span>
+              <span id="confirm-mode-pill" class="px-gutter-sm py-gutter-xs bg-dark-surface-container border border-dark-outline-variant rounded-sm font-label text-label-md text-dark-primary" data-design-text-token="label-md">AI BOTS</span>
+            </div>
+            <h2 id="confirm-team-name" class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">
+              Chennai Super Kings
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-gutter-md bg-dark-surface-container-low border border-dark-outline-variant rounded-sm px-gutter-md py-gutter-sm">
+            <div class="flex flex-col">
+              <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Starting Purse</span>
+              <span id="confirm-purse" class="font-mono text-mono-md text-dark-primary tabular-nums" data-design-text-token="mono-md">₹28.05 Cr</span>
+            </div>
+            <div class="w-px h-8 bg-dark-outline-variant"></div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Slots Open</span>
+              <span id="confirm-slots" class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">6 Slots (19/25)</span>
+            </div>
+            <div class="w-px h-8 bg-dark-outline-variant"></div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">OS Open</span>
+              <span id="confirm-os" class="font-mono text-mono-md text-dark-secondary tabular-nums" data-design-text-token="mono-md">2 OS (6/8)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+          <a href="../auction-summary/AuctionSummary.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-md bg-dark-surface-container text-dark-on-surface rounded-sm border border-dark-outline-variant font-label hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">View Retained Squads</span>
+          </a>
+
+          <a id="btn-enter-auction" href="../live-auction-room/LiveAuctionRoom.html?team=CSK&amp;mode=ai&amp;voice=1" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md bg-team-rcb text-on-team-rcb rounded-sm border border-team-rcb font-headline hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">gavel</span>
+            <span id="btn-enter-label" data-design-text-token="title-md" class="font-headline text-title-md">Start Auction as CSK</span>
+          </a>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script>
+    const FRANCHISES = [
+      { code: 'LSG', name: 'Lucknow Super Giants', purse: 47.45, players: 18, overseas: 5, maxSquad: 25, maxOS: 8, rtm: 1, titles: 0, venue: 'Ekana Stadium', captain: 'Nicholas Pooran', bg: 'bg-team-lsg', text: 'text-on-team-lsg', retained: ['Nicholas Pooran', 'Kuldeep Yadav', 'Mayank Yadav', 'Ravi Bishnoi'] },
+      { code: 'KKR', name: 'Kolkata Knight Riders', purse: 41.65, players: 17, overseas: 5, maxSquad: 25, maxOS: 8, rtm: 1, titles: 3, venue: 'Eden Gardens', captain: 'Rinku Singh', bg: 'bg-team-kkr', text: 'text-on-team-kkr', retained: ['Rinku Singh', 'Sunil Narine', 'Varun Chakravarthy', 'Harshit Rana'] },
+      { code: 'SRH', name: 'Sunrisers Hyderabad', purse: 40.15, players: 18, overseas: 5, maxSquad: 25, maxOS: 8, rtm: 1, titles: 1, venue: 'Uppal Stadium', captain: 'Pat Cummins', bg: 'bg-team-srh', text: 'text-on-team-srh', retained: ['Pat Cummins', 'Travis Head', 'Abhishek Sharma', 'Heinrich Klaasen'] },
+      { code: 'DC',  name: 'Delhi Capitals', purse: 39.50, players: 16, overseas: 4, maxSquad: 25, maxOS: 8, rtm: 2, titles: 0, venue: 'Arun Jaitley Stadium', captain: 'KL Rahul', bg: 'bg-team-dc', text: 'text-on-team-dc', retained: ['Rishabh Pant', 'KL Rahul', 'Axar Patel', 'Mitchell Starc'] },
+      { code: 'MI',  name: 'Mumbai Indians', purse: 30.25, players: 16, overseas: 6, maxSquad: 25, maxOS: 8, rtm: 1, titles: 5, venue: 'Wankhede Stadium', captain: 'Hardik Pandya', bg: 'bg-team-mi', text: 'text-on-team-mi', retained: ['Jasprit Bumrah', 'Suryakumar Yadav', 'Rohit Sharma', 'Hardik Pandya'] },
+      { code: 'CSK', name: 'Chennai Super Kings', purse: 28.05, players: 19, overseas: 6, maxSquad: 25, maxOS: 8, rtm: 1, titles: 5, venue: 'MA Chidambaram', captain: 'Ruturaj Gaikwad', bg: 'bg-team-csk', text: 'text-on-team-csk', retained: ['Ruturaj Gaikwad', 'Sanju Samson', 'Shivam Dube', 'MS Dhoni'] },
+      { code: 'RR',  name: 'Rajasthan Royals', purse: 27.05, players: 19, overseas: 5, maxSquad: 25, maxOS: 8, rtm: 1, titles: 1, venue: 'Sawai Mansingh', captain: 'Yashasvi Jaiswal', bg: 'bg-team-rr', text: 'text-on-team-rr', retained: ['Yashasvi Jaiswal', 'Ravindra Jadeja', 'Riyan Parag', 'Dhruv Jurel'] },
+      { code: 'PBKS',name: 'Punjab Kings', purse: 18.60, players: 19, overseas: 6, maxSquad: 25, maxOS: 8, rtm: 2, titles: 0, venue: 'Mullanpur Stadium', captain: 'Shreyas Iyer', bg: 'bg-team-pbks', text: 'text-on-team-pbks', retained: ['Shreyas Iyer', 'Prabhsimran Singh', 'Shashank Singh', 'Marco Jansen'] },
+      { code: 'RCB', name: 'Royal Challengers Bengaluru', purse: 14.15, players: 20, overseas: 7, maxSquad: 25, maxOS: 8, rtm: 1, titles: 1, venue: 'M. Chinnaswamy', captain: 'Rajat Patidar', bg: 'bg-team-rcb', text: 'text-on-team-rcb', retained: ['Virat Kohli', 'Rajat Patidar', 'Josh Hazlewood', 'Phil Salt'] },
+      { code: 'GT',  name: 'Gujarat Titans', purse: 8.75, players: 22, overseas: 6, maxSquad: 25, maxOS: 8, rtm: 1, titles: 1, venue: 'Narendra Modi Stadium', captain: 'Shubman Gill', bg: 'bg-team-gt', text: 'text-on-team-gt', retained: ['Shubman Gill', 'Rashid Khan', 'Sai Sudharsan', 'Jos Buttler'] }
+    ];
+
+    let selectedTeam = 'CSK';
+    let selectedMode = 'ai';
+    let voiceOn = true;
+
+    try {
+      const savedTeam = localStorage.getItem('ipl2027_selected_team');
+      if (savedTeam && FRANCHISES.some(f => f.code === savedTeam)) selectedTeam = savedTeam;
+      const savedMode = localStorage.getItem('ipl2027_selected_mode');
+      if (savedMode === 'ai' || savedMode === 'multiplayer') selectedMode = savedMode;
+    } catch (e) {
+      // Ignore storage errors in sandboxed iframes
+    }
+
+    function saveSelection() {
+      try {
+        localStorage.setItem('ipl2027_selected_team', selectedTeam);
+        localStorage.setItem('ipl2027_selected_mode', selectedMode);
+        localStorage.setItem('ipl2027_voice', voiceOn ? '1' : '0');
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('franchise-grid');
+      grid.innerHTML = FRANCHISES.map(f => {
+        const isSelected = f.code === selectedTeam;
+        const borderClass = isSelected
+          ? 'border-dark-primary bg-dark-surface-container'
+          : 'border-dark-outline-variant bg-dark-surface-container-lowest hover:border-dark-primary/60 hover:bg-dark-surface-container-low';
+        const selectedPill = isSelected
+          ? '<span class="px-gutter-xs py-gutter-xs bg-dark-primary text-dark-on-primary rounded-sm font-label text-label-sm">SELECTED</span>'
+          : '<span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">' + (f.maxSquad - f.players) + ' slots</span>';
+        const titleBadge = f.titles > 0
+          ? `<span class="font-mono text-mono-sm text-dark-secondary tabular-nums">${f.titles}★</span>`
+          : `<span class="font-mono text-mono-sm text-dark-on-surface-variant">0★</span>`;
+
+        return `
+          <button
+            type="button"
+            data-team-card="${f.code}"
+            aria-pressed="${isSelected}"
+            class="text-left border ${borderClass} rounded-md overflow-hidden flex flex-col justify-between h-full transition-colors duration-state-change ease-state-change"
+          >
+            <div class="h-1.5 w-full ${f.bg}"></div>
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm w-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm font-headline text-label-lg ${f.bg} ${f.text}">${f.code}</span>
+                    ${titleBadge}
+                  </div>
+                  ${selectedPill}
+                </div>
+                <div class="flex flex-col">
+                  <h2 class="font-headline text-title-md text-dark-on-surface">${f.name}</h2>
+                  <span class="font-body text-body-sm text-dark-on-surface-variant">${f.venue} · Capt: ${f.captain}</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-gutter-xs bg-dark-surface-container-low border border-dark-outline-variant rounded-sm p-gutter-xs">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">PURSE</span>
+                  <span class="font-mono text-mono-md text-dark-primary tabular-nums">₹${f.purse.toFixed(2)} Cr</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-dark-on-surface-variant">SQUAD · RTM</span>
+                  <span class="font-mono text-mono-sm text-dark-on-surface tabular-nums">${f.players}/${f.maxSquad} · ${f.rtm} RTM</span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-dark-outline-variant">
+                <span class="font-label text-label-sm text-dark-on-surface-variant">RETAINED CORE</span>
+                <p class="font-body text-body-sm text-dark-on-surface-variant">${f.retained.join(' · ')}</p>
+              </div>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-team-card]').forEach(btn => {
+        btn.addEventListener('click', function () {
+          selectedTeam = this.getAttribute('data-team-card');
+          saveSelection();
+          renderAll();
+        });
+      });
+    }
+
+    function renderConfirmation() {
+      const f = FRANCHISES.find(x => x.code === selectedTeam) || FRANCHISES[5];
+      document.getElementById('lobby-team-bar').className = `h-1.5 w-full ${f.bg} transition-colors duration-state-change ease-state-change`;
+
+      const badge = document.getElementById('confirm-team-badge');
+      badge.className = `px-gutter-md py-gutter-sm rounded-sm font-headline text-title-lg ${f.bg} ${f.text}`;
+      badge.textContent = f.code;
+
+      document.getElementById('confirm-team-name').textContent = f.name;
+      document.getElementById('confirm-mode-pill').textContent = selectedMode === 'ai' ? 'AI BOTS' : 'MULTIPLAYER';
+      document.getElementById('confirm-purse').textContent = `₹${f.purse.toFixed(2)} Cr`;
+      document.getElementById('confirm-slots').textContent = `${f.maxSquad - f.players} Slots (${f.players}/${f.maxSquad})`;
+      document.getElementById('confirm-os').textContent = `${f.maxOS - f.overseas} OS · ${f.rtm} RTM`;
+
+      const enterBtn = document.getElementById('btn-enter-auction');
+      enterBtn.href = `../live-auction-room/LiveAuctionRoom.html?team=${f.code}&mode=${selectedMode}&voice=${voiceOn ? '1' : '0'}`;
+      document.getElementById('btn-enter-label').textContent = `Start Auction as ${f.code}`;
+    }
+
+    function renderAll() {
+      renderGrid();
+      renderConfirmation();
+    }
+
+    document.getElementById('lobby-mode-ai').addEventListener('click', function () {
+      selectedMode = 'ai';
+      this.setAttribute('aria-pressed', 'true');
+      this.className = 'px-gutter-md py-gutter-xs rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change';
+      const mp = document.getElementById('lobby-mode-multiplayer');
+      mp.setAttribute('aria-pressed', 'false');
+      mp.className = 'px-gutter-md py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change';
+      saveSelection();
+      renderConfirmation();
+    });
+
+    document.getElementById('lobby-mode-multiplayer').addEventListener('click', function () {
+      selectedMode = 'multiplayer';
+      this.setAttribute('aria-pressed', 'true');
+      this.className = 'px-gutter-md py-gutter-xs rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change';
+      const ai = document.getElementById('lobby-mode-ai');
+      ai.setAttribute('aria-pressed', 'false');
+      ai.className = 'px-gutter-md py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change';
+      saveSelection();
+      renderConfirmation();
+    });
+
+    document.getElementById('lobby-voice-toggle').addEventListener('click', function () {
+      voiceOn = !voiceOn;
+      this.setAttribute('aria-pressed', voiceOn ? 'true' : 'false');
+      document.getElementById('lobby-voice-icon').textContent = voiceOn ? 'volume_up' : 'volume_off';
+      document.getElementById('lobby-voice-label').textContent = voiceOn ? 'Mallika Sagar Voice: ON' : 'Mallika Sagar Voice: OFF';
+      this.className = voiceOn
+        ? 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-dark-surface-container text-dark-primary rounded-sm border border-dark-primary font-label text-label-lg hover:bg-dark-primary/10 transition-colors duration-state-change ease-state-change'
+        : 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-dark-surface-container text-dark-on-surface-variant rounded-sm border border-dark-outline-variant font-label text-label-lg hover:text-dark-on-surface transition-colors duration-state-change ease-state-change';
+      saveSelection();
+      renderConfirmation();
+    });
+
+    renderAll();
+  </script>
+
+
+</body></html>

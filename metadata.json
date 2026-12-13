@@ -1,0 +1,6 @@
+{
+  "name": "TATA IPL 2027 Auction",
+  "description": "Official TATA IPL 2027 Mega Auction simulator featuring all 10 franchises, 39 sets, 282 shortlisted players, AI bots or multiplayer paddles, live Mallika Sagar voice calls, squad breakdown, and bidding history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
